@@ -1,0 +1,46 @@
+{
+    "sourceFile": "vite-project/src/component/Table.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 7,
+            "patches": [
+                {
+                    "date": 1742650842471,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742650848548,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n-import React from 'react'\r\n \r\n export default function Table() {\r\n   return (\r\n-    <div>Table</div>\r\n+import React from 'react'\r\n+    \r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742650864216,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,13 @@\n \r\n export default function Table() {\r\n   return (\r\n-import React from 'react'\r\n-    \r\n+    <div className=\"table\">\r\n+        <h1>Expenses</h1>\r\n+        <div className=\"card\"></div>\r\n+        <div className=\"card\"></div>\r\n+        <div className=\"card\"></div>\r\n+        <div className=\"card\"></div>\r\n+\r\n+      </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742650919568,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,8 +6,7 @@\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n-\r\n       </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742650952756,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,11 +2,13 @@\n export default function Table() {\r\n   return (\r\n     <div className=\"table\">\r\n         <h1>Expenses</h1>\r\n+        <div className=\"card\">\r\n+            \r\n+        </div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n-        <div className=\"card\"></div>\r\n       </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742650961180,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n   return (\r\n     <div className=\"table\">\r\n         <h1>Expenses</h1>\r\n         <div className=\"card\">\r\n-            \r\n+            <h4>shopping</h4>\r\n         </div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n"
+                },
+                {
+                    "date": 1742650967005,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n     <div className=\"table\">\r\n         <h1>Expenses</h1>\r\n         <div className=\"card\">\r\n             <h4>shopping</h4>\r\n-            \r\n+            b\r\n         </div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n         <div className=\"card\"></div>\r\n"
+                },
+                {
+                    "date": 1742650975020,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,15 @@\n+\r\n+export default function Table() {\r\n+  return (\r\n+    <div className=\"table\">\r\n+        <h1>Expenses</h1>\r\n+        <div className=\"card\">\r\n+            <h4>shopping</h4>\r\n+            <span>20$</span>\r\n+        </div>\r\n+        <div className=\"card\"></div>\r\n+        <div className=\"card\"></div>\r\n+        <div className=\"card\"></div>\r\n+      </div>\r\n+  )\r\n+}\r\n"
+                }
+            ],
+            "date": 1742650842471,
+            "name": "Commit-0",
+            "content": "import React from 'react'\r\n\r\nexport default function Table() {\r\n  return (\r\n    <div>Table</div>\r\n  )\r\n}\r\n"
+        }
+    ]
+}

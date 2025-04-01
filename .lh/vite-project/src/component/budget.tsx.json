@@ -1,0 +1,74 @@
+{
+    "sourceFile": "vite-project/src/component/budget.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 14,
+            "patches": [
+                {
+                    "date": 1742617299007,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742617314709,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,5 @@\n-import React from 'react'\r\n \r\n export default function budget() {\r\n   return (\r\n-    <div>budget</div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742617321781,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,7 @@\n \r\n export default function budget() {\r\n   return (\r\n+    <div className=\"budget\"></div>\r\n+\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742617419383,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n \r\n export default function budget() {\r\n   return (\r\n-    <div className=\"budget\"></div>\r\n-\r\n+    <div className=\"budget\">jbjbbjbbb</div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742617426462,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-\r\n+import \r\n export default function budget() {\r\n   return (\r\n     <div className=\"budget\">jbjbbjbbb</div>\r\n   )\r\n"
+                },
+                {
+                    "date": 1742617432513,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import \r\n+import Flex from \"./flex\"\r\n export default function budget() {\r\n   return (\r\n     <div className=\"budget\">jbjbbjbbb</div>\r\n   )\r\n"
+                },
+                {
+                    "date": 1742617438102,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import Flex from \"./flex\"\r\n+import Flex from \"./Flex\"\r\n export default function budget() {\r\n   return (\r\n     <div className=\"budget\">jbjbbjbbb</div>\r\n   )\r\n"
+                },
+                {
+                    "date": 1742617478825,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import Flex from \"./Flex\"\r\n-export default function budget() {\r\n+export default function Budget() {\r\n   return (\r\n     <div className=\"budget\">jbjbbjbbb</div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742617492847,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +0,0 @@\n-import Flex from \"./Flex\"\r\n-export default function Budget() {\r\n-  return (\r\n-    <div className=\"budget\">jbjbbjbbb</div>\r\n-  )\r\n-}\r\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742617500840,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-\n+impo\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742617506944,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,6 @@\n-impo\n\\ No newline at end of file\n+\r\n+export default function budget() {\r\n+  return (\r\n+    <div>budget</div>\r\n+  )\r\n+}\r\n"
+                },
+                {
+                    "date": 1742617512396,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n+import Bu\r\n \r\n export default function budget() {\r\n   return (\r\n     <div>budget</div>\r\n"
+                },
+                {
+                    "date": 1742617517724,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import Bu\r\n+import Budge\r\n \r\n export default function budget() {\r\n   return (\r\n     <div>budget</div>\r\n"
+                },
+                {
+                    "date": 1742617523706,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import budge\r\n+import budget\r\n \r\n export default function budget() {\r\n   return (\r\n     <div>budget</div>\r\n"
+                },
+                {
+                    "date": 1742617770199,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n export default function Budget() {\r\n   return (\r\n-    <div className=\"\">budg</div>\r\n+    <div className=\"b\">budg</div>\r\n   )\r\n }\r\n"
+                }
+            ],
+            "date": 1742617299007,
+            "name": "Commit-0",
+            "content": "import React from 'react'\r\n\r\nexport default function budget() {\r\n  return (\r\n    <div>budget</div>\r\n  )\r\n}\r\n"
+        }
+    ]
+}

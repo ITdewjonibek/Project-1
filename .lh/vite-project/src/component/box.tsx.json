@@ -1,0 +1,54 @@
+{
+    "sourceFile": "vite-project/src/component/box.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 9,
+            "patches": [
+                {
+                    "date": 1742619563252,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742619569177,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n-import React from 'react'\r\n \r\n export default function box() {\r\n   return (\r\n-    <div>box</div>\r\n+    <div className=\"\">box</div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742619594936,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +0,0 @@\n-\r\n-export default function box() {\r\n-  return (\r\n-    <div className=\"\">box</div>\r\n-  )\r\n-}\r\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742619640180,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,7 @@\n-\n+import React from 'react'\r\n+\r\n+export default function box() {\r\n+  return (\r\n+    <div>box</div>\r\n+  )\r\n+}\r\n"
+                },
+                {
+                    "date": 1742621074209,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n-import React from 'react'\r\n \r\n export default function box() {\r\n   return (\r\n-    <div>box</div>\r\n+    <div className=\"budget\">box</div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742622132758,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,9 @@\n+import React from \"react\";\r\n \r\n-export default function box() {\r\n-  return (\r\n-    <div className=\"budget\">box</div>\r\n-  )\r\n+interface BoxProps {\r\n+  children?: React.ReactNode; // `children` propsni qabul qiladi\r\n }\r\n+\r\n+export default function Box({ children }: BoxProps) {\r\n+  return <div className=\"box\">{children}</div>;\r\n+}\r\n"
+                },
+                {
+                    "date": 1742622183915,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,10 @@\n import React from \"react\";\r\n \r\n interface BoxProps {\r\n-  children?: React.ReactNode; // `children` propsni qabul qiladi\r\n+  children?: React.ReactNode;\r\n }\r\n \r\n export default function Box({ children }: BoxProps) {\r\n   return <div className=\"box\">{children}</div>;\r\n+  \r\n }\r\n"
+                },
+                {
+                    "date": 1742622192741,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,7 +4,6 @@\n   children?: React.ReactNode;\r\n }\r\n \r\n export default function Box({ children }: BoxProps) {\r\n-  return <div className=\"box\">{children}</div>;\r\n-  \r\n+  return (<div className=\"box\">{children}</div>;\r\n }\r\n"
+                },
+                {
+                    "date": 1742622199489,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,6 +4,7 @@\n   children?: React.ReactNode;\r\n }\r\n \r\n export default function Box({ children }: BoxProps) {\r\n-  return (<div className=\"box\">{children}</div>;\r\n+  return (\r\n+  <div className=\"box\">{children}</div>;)\r\n }\r\n"
+                },
+                {
+                    "date": 1742622207032,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,7 +6,7 @@\n \r\n export default function Box({ children }: BoxProps) {\r\n   return (\r\n   <div className=\"box\">{children}</div>\r\n-  <div></div>\r\n+  <div ></div>\r\n )\r\n }\r\n"
+                }
+            ],
+            "date": 1742619563252,
+            "name": "Commit-0",
+            "content": "import React from 'react'\r\n\r\nexport default function box() {\r\n  return (\r\n    <div>box</div>\r\n  )\r\n}\r\n"
+        }
+    ]
+}

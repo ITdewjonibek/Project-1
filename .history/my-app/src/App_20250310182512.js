@@ -1,0 +1,21 @@
+import React from 'react'
+import imf from './imglar/cars.jpg'
+
+const [mens]
+
+export default function App() {
+    return(
+        <div className='darkglass'>
+            <button className='btn1'>+</button>
+                <img src={imf}></img>
+            <button className='btn2'>+</button>
+
+            <div className='dark'></div>
+
+            <div className='flex'>
+            <button onClick={}><i class='bx bx-zoom-in'></i></button>
+            <button><i class='bx bx-zoom-out' ></i></button>
+            </div>
+        </div>
+    )
+}

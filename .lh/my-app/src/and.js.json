@@ -1,0 +1,38 @@
+{
+    "sourceFile": "my-app/src/and.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 5,
+            "patches": [
+                {
+                    "date": 1741520637677,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741520642771,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-fr\n\\ No newline at end of file\n+f\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741520662738,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,7 @@\n-f\n\\ No newline at end of file\n+import React from 'react'\r\n+\r\n+export default function and() {\r\n+  return (\r\n+    <div>and<\r\n+  )\r\n+}\r\n"
+                },
+                {
+                    "date": 1741520668763,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\r\n \r\n export default function and() {\r\n   return (\r\n-    <div>and<\r\n+    <div cla></div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741520674355,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,9 @@\n import React from 'react'\r\n \r\n export default function and() {\r\n   return (\r\n-    <div className='center'></div>\r\n+    <div className='center'>\r\n+        \r\n+    </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741521108742,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n             <div className='igol'>\r\n                 <div className='sircle'>\r\n \r\n                 </div>\r\n-                <div className='text'></div>\r\n+                <div className='texti'></div>\r\n             </div>\r\n         </div>\r\n     </div>\r\n   )\r\n"
+                }
+            ],
+            "date": 1741520637677,
+            "name": "Commit-0",
+            "content": "fr"
+        }
+    ]
+}

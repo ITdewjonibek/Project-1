@@ -1,0 +1,36 @@
+.darkglass{
+  width:100%;
+  height:729px;
+  padding-top:250px;
+  background-color:black;
+ 
+}
+.darkglass .dark{
+    position: relative;
+    width:800px;
+    transform: scaleY(0.3);
+    height: 300px;
+    box-shadow: 0px 50px 10px 20px rgb(255, 255, 254);
+    margin:0px auto;
+    background-color: rgb(19, 18, 18);
+    border-radius:50%;
+}
+.darkglass img{
+    top:30px;
+    left:33%;
+    box-shadow: 0px 0px 100px 2px rgb(12, 239, 201);
+    position: absolute;
+    z-index:1;
+}
+.darkglass .flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    
+}
+.darkglass .flex button{
+    width:100px;
+    height: 30px;
+    
+}

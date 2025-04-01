@@ -1,0 +1,19 @@
+
+export default function Table() {
+  return (
+    <div className="table">
+        <h1>Expenses</h1>
+        <div className="card">
+            <h4>shopping</h4>
+            <div style={{display:'flex'}}>
+            <span>20$</span>
+            <i className='bx bx-message-x' style={{fontSize:'20px'}}></i>
+            </div>
+            
+        </div>
+        <div className="card"></div>
+        <div className="card"></div>
+        <div className="card"></div>
+      </div>
+  )
+}

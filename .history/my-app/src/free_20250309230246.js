@@ -1,0 +1,53 @@
+import React from 'react'
+import './All.css'
+import Imgfree from './imgf/image copy 4.png'
+
+export default function free() {
+  return (
+    <div className='free'>
+    <div className='center'>
+        <div className='tex'>
+        <h2>Our Featured Products</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut <br></br> labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        </div>
+        <div className='card'>
+                                            
+           <button>Hoodie</button>
+           <button> Accessories </button>
+           <button>Mens </button>
+           <button>Womans</button>
+           <button>Trendy</button>
+           <button>T-Shirt</button>
+
+        </div>
+        <div className='cards'>
+           <div className='boxs'></div>
+           <div className='boxs'></div>
+           <div className='boxs'></div>
+           <div className='boxs'></div>
+           <div className='boxs'></div>
+           <div className='boxs'></div>
+
+        </div>
+        <button className='btns'>View All</button>
+    </div>
+    <div className='pol'>
+        <div className='elon'>
+            <h4>Super discount for your first purchase</h4>
+            <div className='byton'>FREE10DELIVERY</div>
+            <h4>Use discount code in checkout!</h4>
+        </div>
+    </div>
+    <div className='blog'>
+        <div className='textblog'>
+            <h4></h4>
+        </div>
+    </div>
+    </div>
+    
+
+
+
+
+  )
+}

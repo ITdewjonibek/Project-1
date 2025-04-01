@@ -1,0 +1,30 @@
+{
+    "sourceFile": "my-app/src/index.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1741434888381,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741434894668,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-h2\n\\ No newline at end of file\n+h2{\r\n+    color:navy;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741434932965,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n h2{\r\n-    color:navy;\r\n+    color:rgb(103, 103, 158);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741434940370,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n h2{\r\n-    color:rgb(103, 103, 158);\r\n+    color:rgb(72, 202, 12);\r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1741434888381,
+            "name": "Commit-0",
+            "content": "h2"
+        }
+    ]
+}

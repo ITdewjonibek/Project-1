@@ -1,0 +1,34 @@
+import React from 'react'
+
+
+
+let users=['hello','men','sen']
+let obj={
+    name:'Jonibek'
+}
+export default function App() {
+  return (
+    <div>
+        {
+            users.map(
+                     let =
+                      user=><table class="table">
+                      <thead>
+                        
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th scope="row">1</th>
+                          <td>{user}</td>
+                          <td>{user}</td>
+                          <td>{user}</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                     )
+            
+        }
+        <h3>{obj.name}</h3>
+    </div>
+  )
+}

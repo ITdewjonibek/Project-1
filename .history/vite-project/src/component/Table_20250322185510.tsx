@@ -1,0 +1,19 @@
+
+export default function Table() {
+  return (
+    <div className="table">
+        <h1>Expenses</h1>
+        <div className="card" style={{display:'flex',justifyContent:'space-between',padding:'0px 10px',alignItems:'center'}}>
+            <h4>shopping</h4>
+            <div style={{display:'flex',alignItems:'center',gap:'10px'}}>
+            <span style={{backgroundColor:'blue',borderRadius:'10px',color:'white'}} >20$</span>
+            <i className='bx bx-message-x' style={{fontSize:'20px'}}></i>
+            </div>
+            
+        </div>
+        <div className="card"></div>
+        <div className="card"></div>
+        <div className="card"></div>
+      </div>
+  )
+}

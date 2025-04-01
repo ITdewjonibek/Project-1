@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+.grids{
+    padding-top:20px;
+    width:90%;
+    height:300px;
+    margin:0px auto;
+    
+    
+}
+.grids .budget{
+    margin:0px auto;
+    width:450px;
+    height: 40px;
+    background-color:black;
+}
+.grids .page1{
+    display:grid;
+    pa
+    grid-template-columns:1fr 1fr 1fr;
+}

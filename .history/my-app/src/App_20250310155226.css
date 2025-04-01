@@ -1,0 +1,71 @@
+/* .darkglass{
+  width:100%;
+  height:729px;
+  padding-top:150px;
+  background-color:black;
+  background: linear-gradient(217deg, rgb(29, 29, 29), rgba(63, 62, 62, 0.881) 70.71%),
+            linear-gradient(127deg, rgba(84, 86, 84, 0.8), rgba(0,255,0,0) 70.71%),
+            linear-gradient(336deg, rgba(18, 18, 18, 0.921), rgba(130, 130, 131, 0.924) 70.71%);  
+}
+.darkglass .dark{
+    width:800px;
+    transform: scaleY(0.3);
+    height: 300px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+    margin:0px auto;
+    background-color: antiquewhite;
+    border-radius:50%;
+} */
+.darkglass {
+    width: 100%;
+    height: 729px;
+    padding-top: 150px;
+    background-color: black;
+    background: linear-gradient(217deg, rgb(29, 29, 29), rgba(63, 62, 62, 0.881) 70.71%),
+                linear-gradient(127deg, rgba(84, 86, 84, 0.8), rgba(0,255,0,0) 70.71%),
+                linear-gradient(336deg, rgba(18, 18, 18, 0.921), rgba(130, 130, 131, 0.924) 70.71%);  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .disk-container {
+    position: relative;
+    width: 800px;
+    height: 200px;
+  }
+  
+  /* **Yon devor (diskning qalinligi)** */
+  .disk-side {
+    position: absolute;
+    width: 100%;
+    height: 80px; /* Diskning balandligi */
+    background: linear-gradient(to bottom, #777, #222);
+    border-radius: 50%;
+    top: 40px;
+    left: 0;
+  }
+  
+  /* **Yuqori ellips (diskning ustki qismi)** */
+  .dark {
+    width: 100%;
+    height: 100px;
+    background: radial-gradient(circle at center, antiquewhite, #ccc);
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* **Pastki ellips (diskning tag qismi)** */
+  .disk-bottom {
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    background: radial-gradient(circle at center, #222, #000);
+    border-radius: 50%;
+    top: 80px;
+    left: 0;
+  }
+  

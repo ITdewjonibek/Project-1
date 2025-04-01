@@ -1,0 +1,194 @@
+{
+    "sourceFile": "vite-project/src/components/user.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 44,
+            "patches": [
+                {
+                    "date": 1742278126578,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742278131969,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,6 @@\n-r\n\\ No newline at end of file\n+\r\n+export default function user() {\r\n+  return (\r\n+    <div>user</div>\r\n+  )\r\n+}\r\n"
+                },
+                {
+                    "date": 1742278461871,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,8 @@\n \r\n export default function user() {\r\n   return (\r\n-    <div>user</div>\r\n+    <div>\r\n+        \r\n+    </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742278483535,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n \r\n export default function user() {\r\n   return (\r\n-    <div>\r\n-        \r\n+    <div className=\"\">\r\n+\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742279826395,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n \r\n export default function user() {\r\n   return (\r\n-    <div className=\"\">\r\n-\r\n+    <div className=\"User\">\r\n+       \r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742279848243,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n \r\n export default function user() {\r\n+    \r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742279853993,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n \r\n export default function user() {\r\n-    \r\n+    const []\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742279861076,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n \r\n export default function user() {\r\n-    const []\r\n+    const [user,setuser]\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742279868226,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n \r\n export default function user() {\r\n-    const [user,setuser]\r\n+    const [user,setuser]=User\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742279876563,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n \r\n export default function user() {\r\n-    const [user,setuser]=User\r\n+    const [user,setuser]=user\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742279884040,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n+import { useState } from \"react\"\r\n \r\n export default function user() {\r\n-    const [user,setuser]=user\r\n+    const [user,setuser]=useState([])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742279893230,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,10 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n-    const [user,setuser]=useState([])\r\n+    const [user,setuser]=useState([\r\n+        {id}\r\n+    ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742279949285,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id}\r\n+        {id:1,}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742279958191,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,}\r\n+        {id:1,name:}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742279971944,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,name:}\r\n+        {id:1,name:'Save message'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742279977843,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,name:'Save message'}\r\n+        {id:1,name:'Save message',phone:}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742279985526,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,name:'Save message',phone:}\r\n+        {id:1,name:'Save message',phone:'+'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742279990627,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,name:'Save message',phone:'+'}\r\n+        {id:1,name:'Save message',phone:'+9989'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742279996641,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,name:'Save message',phone:'+9989'}\r\n+        {id:1,name:'Save message',phone:'+9989467583'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280006280,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,10 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,name:'Save message',phone:'+9989467583'}\r\n+        {id:1,name:'Save message',phone:'+998946758343'}\r\n+        \r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280011604,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,10 @@\n import { useState } from \"react\"\r\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n-        {id:1,name:'Save message',phone:'+998946758343'}\r\n-        \r\n+        {id:1,name:'Save message',phone:'+998946758343'},\r\n+        {id:}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280017805,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n-        {id:}\r\n+        {id:2,name:}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280026522,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n-        {id:2,name:}\r\n+        {id:2,name:'Jamsg'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280036720,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n-        {id:2,name:'Jamsg'}\r\n+        {id:2,name:'Jamshid',phone}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280045442,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n-        {id:2,name:'Jamshid',phone}\r\n+        {id:2,name:'Jamshid',phone:'+9989'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280050625,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n-        {id:2,name:'Jamshid',phone:'+9989'}\r\n+        {id:2,name:'Jamshid',phone:'+998936453784'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280056442,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,10 @@\n \r\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n-        {id:2,name:'Jamshid',phone:'+998936453784'}\r\n+        {id:2,name:'Jamshid',phone:'+998936453784'},\r\n+        {}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280065288,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {}\r\n+        {id:3,name:''}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280072880,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {id:3,name:''}\r\n+        {id:3,name:'murod',phone}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280078174,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {id:3,name:'murod',phone}\r\n+        {id:3,name:'Ali',phone:}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280084682,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {id:3,name:'Ali',phone:}\r\n+        {id:3,name:'Ali',phone:'+994'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280091648,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {id:3,name:'Ali',phone:'+994'}\r\n+        {id:3,name:'Ali',phone:'+9997'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280099315,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n export default function user() {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {id:3,name:'Ali',phone:'+9997'}\r\n+        {id:3,name:'Ali',phone:'+9989759432'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280371115,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,11 @@\n import { useState } from \"react\"\r\n \r\n-export default function user() {\r\n+export default function user(prop) {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {id:3,name:'Ali',phone:'+9989759432'}\r\n+        {id:3,name:'Ali',phone:'+998975943239'}\r\n     ])\r\n   return (\r\n     <div className=\"User\">\r\n        \r\n"
+                },
+                {
+                    "date": 1742280376998,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import { useState } from \"react\"\r\n \r\n-export default function user(prop) {\r\n+export default function user(props) {\r\n     const [user,setuser]=useState([\r\n         {id:1,name:'Save message',phone:'+998946758343'},\r\n         {id:2,name:'Jamshid',phone:'+998936453784'},\r\n         {id:3,name:'Ali',phone:'+998975943239'}\r\n"
+                },
+                {
+                    "date": 1742280395595,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,8 @@\n import { useState } from \"react\"\r\n \r\n export default function user(props) {\r\n-    const [user,setuser]=useState([\r\n-        {id:1,name:'Save message',phone:'+998946758343'},\r\n-        {id:2,name:'Jamshid',phone:'+998936453784'},\r\n-        {id:3,name:'Ali',phone:'+998975943239'}\r\n-    ])\r\n+    \r\n   return (\r\n     <div className=\"User\">\r\n        \r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742280563778,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,4 @@\n-import { useState } from \"react\"\r\n \r\n export default function user(props) {\r\n     \r\n   return (\r\n"
+                },
+                {
+                    "date": 1742280677448,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n export default function user(props) {\r\n     \r\n   return (\r\n     <div className=\"User\">\r\n-       \r\n+       <h1></h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742280685445,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n export default function user(props) {\r\n     \r\n   return (\r\n     <div className=\"User\">\r\n-       <h1></h1>\r\n+       <h1>{props.user.}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742280751231,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,11 @@\n+ \r\n \r\n+in\r\n export default function user(props) {\r\n     \r\n   return (\r\n     <div className=\"User\">\r\n-       <h1>{props.user.}</h1>\r\n+       <h1>{props.user.id}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742280759421,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n  \r\n \r\n-in\r\n+interface\r\n export default function user(props) {\r\n     \r\n   return (\r\n     <div className=\"User\">\r\n"
+                },
+                {
+                    "date": 1742280769705,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n  \r\n+int\r\n \r\n-interface\r\n export default function user(props) {\r\n     \r\n   return (\r\n     <div className=\"User\">\r\n"
+                },
+                {
+                    "date": 1742280807380,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n  \r\n-int\r\n+interface \r\n \r\n export default function user(props) {\r\n     \r\n   return (\r\n"
+                },
+                {
+                    "date": 1742313120366,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n  \r\n-interface\r\n+interface \r\n \r\n export default function user(props) {\r\n     \r\n   return (\r\n"
+                },
+                {
+                    "date": 1742410863202,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,23 +11,9 @@\n        {\r\n         props.users.map(user=><div className=\"uset\" key={user.id}>{user.name}</div>)\r\n        }\r\n \r\n-<Modal\r\n-  open={open}\r\n-  onClose={handleClose}\r\n-  aria-labelledby=\"modal-modal-title\"\r\n-  aria-describedby=\"modal-modal-description\"\r\n->\r\n-  <Box sx={style}>\r\n-    <Typography id=\"modal-modal-title\" variant=\"h6\" component=\"h2\">\r\n-      Text in a modal\r\n-    </Typography>\r\n-    <Typography id=\"modal-modal-description\" sx={{ mt: 2 }}>\r\n-      Duis mollis, est non commodo luctus, nisi erat porttitor ligula.\r\n-    </Typography>\r\n-  </Box>\r\n-</Modal>       \r\n+       \r\n     </div>\r\n     \r\n   )\r\n }\r\n"
+                }
+            ],
+            "date": 1742278126578,
+            "name": "Commit-0",
+            "content": "r"
+        }
+    ]
+}

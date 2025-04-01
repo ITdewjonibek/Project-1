@@ -1,0 +1,13 @@
+
+export default function Table() {
+  return (
+    <div className="table">
+        <h1>Expenses</h1>
+        <div className="card"></div>
+        <div className="card"></div>
+        <div className="card"></div>
+        <div className="card"></div>
+
+      </div>
+  )
+}

@@ -1,0 +1,18 @@
+.halk{
+    width:100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.halk .center .menu{
+    display:flex;
+    align-items: center;
+    gap:10px;
+}
+
+.halk .center{
+    width:1170px;
+    height:45px;
+}
+.halk .center{}

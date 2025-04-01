@@ -1,0 +1,78 @@
+{
+    "sourceFile": "my-app/src/All.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 15,
+            "patches": [
+                {
+                    "date": 1741438734688,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741438740644,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,4 +2,7 @@\n     width:1440px;\r\n     height:1000px;\r\n     background-color:red;\r\n }\r\n+*{\r\n+    margin: 0;padding: 0;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438747189,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,6 +3,8 @@\n     height:1000px;\r\n     background-color:red;\r\n }\r\n *{\r\n-    margin: 0;padding: 0;\r\n+    margin: 0;\r\n+    padding: 0;\r\n+    box-sizing: border-box;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438756303,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,5 +6,6 @@\n *{\r\n     margin: 0;\r\n     padding: 0;\r\n     box-sizing: border-box;\r\n+    margin:0px auto;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741439299058,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n .center{\r\n     width:1440px;\r\n     height:1000px;\r\n-    background-color:red;\r\n+    \r\n }\r\n *{\r\n     margin: 0;\r\n     padding: 0;\r\n"
+                },
+                {
+                    "date": 1741439540831,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .center{\r\n-    width:1440px;\r\n+    width:1140px;\r\n     height:1000px;\r\n     \r\n }\r\n *{\r\n"
+                },
+                {
+                    "date": 1741439710729,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-.center{\r\n+.header .center{\r\n     width:1140px;\r\n     height:1000px;\r\n     \r\n }\r\n"
+                },
+                {
+                    "date": 1741439745569,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n .header .center{\r\n     width:1140px;\r\n     height:1000px;\r\n-    \r\n+    border:1px solid black;\r\n }\r\n *{\r\n     margin: 0;\r\n     padding: 0;\r\n"
+                },
+                {
+                    "date": 1741439756330,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,7 @@\n .header .center{\r\n     width:1140px;\r\n     height:1000px;\r\n-    border:1px solid black;\r\n }\r\n *{\r\n     margin: 0;\r\n     padding: 0;\r\n"
+                },
+                {
+                    "date": 1741439763498,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n .header .center{\r\n     width:1140px;\r\n     height:1000px;\r\n+    background-color:gainsboro  ;\r\n }\r\n *{\r\n     margin: 0;\r\n     padding: 0;\r\n"
+                },
+                {
+                    "date": 1741439809642,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n .header .center{\r\n-    width:1140px;\r\n+    width:1170px;\r\n     height:1000px;\r\n-    background-color:gainsboro  ;\r\n+    background-color:gainsboro ;\r\n }\r\n *{\r\n     margin: 0;\r\n     padding: 0;\r\n"
+                },
+                {
+                    "date": 1741454806367,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,9 @@\n .header .center{\r\n     width:1170px;\r\n     height:1000px;\r\n+    font-family: \"Jost\", sans-serif;\r\n+  font-optical-sizing: auto;\r\n     background-color:gainsboro ;\r\n }\r\n *{\r\n     margin: 0;\r\n"
+                },
+                {
+                    "date": 1741454825408,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,8 @@\n .header .center{\r\n     width:1170px;\r\n     height:1000px;\r\n-    font-family: \"Jost\", sans-serif;\r\n-  font-optical-sizing: auto;\r\n+    \r\n     background-color:gainsboro ;\r\n }\r\n *{\r\n     margin: 0;\r\n"
+                },
+                {
+                    "date": 1741459000289,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,13 @@\n .header .center{\r\n     width:1170px;\r\n     height:1000px;\r\n     \r\n-    background-color:gainsboro ;\r\n }\r\n *{\r\n     margin: 0;\r\n     padding: 0;\r\n+    font-family: \"Jost\", sans-serif;\r\n+  font-optical-sizing: auto;\r\n     box-sizing: border-box;\r\n     margin:0px auto;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741521198699,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n .header .center{\r\n     width:1170px;\r\n     height:1000px;\r\n+    background-attachment: fixed;\r\n     \r\n }\r\n *{\r\n     margin: 0;\r\n"
+                },
+                {
+                    "date": 1741521212340,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,7 @@\n .header .center{\r\n     width:1170px;\r\n     height:1000px;\r\n-    background-attachment: fixed;\r\n     \r\n }\r\n *{\r\n     margin: 0;\r\n"
+                }
+            ],
+            "date": 1741438734688,
+            "name": "Commit-0",
+            "content": ".center{\r\n    width:1440px;\r\n    height:1000px;\r\n    background-color:red;\r\n}\r\n"
+        }
+    ]
+}

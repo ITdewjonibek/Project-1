@@ -1,0 +1,98 @@
+{
+    "sourceFile": "vite-project/src/components/chats.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 20,
+            "patches": [
+                {
+                    "date": 1742277959516,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742278118753,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,1 @@\n+rfs\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278413882,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,8 @@\n-rfs\n\\ No newline at end of file\n+\r\n+export default function chats() {\r\n+  return (\r\n+    <div>\r\n+        \r\n+    </div>\r\n+  )\r\n+}\r\n"
+                },
+                {
+                    "date": 1742451295492,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n \r\n export default function chats() {\r\n   return (\r\n-    <div>\r\n-        \r\n+    <div className=\"chats\">\r\n+       chas,ken\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742451330582,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,10 @@\n \r\n export default function chats() {\r\n   return (\r\n     <div className=\"chats\">\r\n-       chas,ken\r\n+       <div className=\"header\">\r\n+        \r\n+       </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742451338145,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,9 @@\n \r\n export default function chats() {\r\n   return (\r\n     <div className=\"chats\">\r\n-       <div className=\"header\">\r\n-        \r\n-       </div>\r\n+       <div className=\"header\"></div>\r\n+       <div className=\"main\"></div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742451343634,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,7 +3,8 @@\n   return (\r\n     <div className=\"chats\">\r\n        <div className=\"header\"></div>\r\n        <div className=\"main\"></div>\r\n+       <div className=\"\"></div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488148733,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,12 @@\n \r\n export default function chats() {\r\n   return (\r\n     <div className=\"chats\">\r\n-       <div className=\"header\"></div>\r\n+       <div className=\"header\">\r\n+        \r\n+       </div>\r\n        <div className=\"main\"></div>\r\n-       <div className=\"\"></div>\r\n+       <div className=\"footer\"></div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488172312,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n export default function chats() {\r\n   return (\r\n     <div className=\"chats\">\r\n        <div className=\"header\">\r\n-        \r\n+         \r\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\"></div>\r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742488402766,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n export default function chats() {\r\n   return (\r\n     <div className=\"chats\">\r\n        <div className=\"header\">\r\n-         \r\n+         <h1>salom</h1>\r\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\"></div>\r\n     </div>\r\n"
+                },
+                {
+                    "date": 1742488556187,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,10 +3,13 @@\n   return (\r\n     <div className=\"chats\">\r\n        <div className=\"header\">\r\n          <h1>salom</h1>\r\n+         <p>njbshbcjj</p>\r\n        </div>\r\n        <div className=\"main\"></div>\r\n-       <div className=\"footer\"></div>\r\n+       <div className=\"footer\">\r\n+        \r\n+       </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488563337,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n          <p>njbshbcjj</p>\r\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\">\r\n-        \r\n+        <h1>jbbbjjnkb</h1>\r\n        </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488571826,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n          <p>njbshbcjj</p>\r\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\">\r\n-        <h1>jbbbjjnkb</h1>\r\n+         \r\n        </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488582187,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n          <p>njbshbcjj</p>\r\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\">\r\n-         \r\n+         <input type=\"text\" />\r\n        </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488601718,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,9 @@\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\">\r\n          <input type=\"text\" />\r\n+         \r\n        </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488701285,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\">\r\n          <input type=\"text\" />\r\n-         \r\n+         <i class='bx bx-smile'></i>\r\n        </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488830735,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\">\r\n          <input type=\"text\" />\r\n-         <i class='bx bx-smile'></i>\r\n+         <i class:st='bx bx-smile'></i>\r\n        </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488836784,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n        </div>\r\n        <div className=\"main\"></div>\r\n        <div className=\"footer\">\r\n          <input type=\"text\" />\r\n-         <i class:st='bx bx-smile'></i>\r\n+         <i class='bx bx-smile'></i>\r\n        </div>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742488843400,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n \r\n+\r\n export default function chats() {\r\n   return (\r\n     <div className=\"chats\">\r\n        <div className=\"header\">\r\n"
+                },
+                {
+                    "date": 1742488850521,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-interface i\r\n+interface i{}\r\n \r\n export default function chats() {\r\n   return (\r\n     <div className=\"chats\">\r\n"
+                },
+                {
+                    "date": 1742490798586,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,21 @@\n+\r\n+\r\n+export default function chats() {\r\n+  return (\r\n+    <div className=\"chats\">\r\n+       <div className=\"header\">\r\n+         <h1>salom</h1>\r\n+         <p>njbshbcjj</p>\r\n+       </div>\r\n+       <div className=\"main\"></div>\r\n+       <div className=\"footer\">\r\n+         <input type=\"text\" />\r\n+         <i className='bx bx-smile'></i>\r\n+         <audio>\r\n+  <source src=\"/Audio/ambient-128950.mp3\" type=\"ambient-128950/mp3\" />\r\n+  Brauzeringiz ushbu audio formatni qo‘llab-quvvatlamaydi.\r\n+</audio>\r\n+       </div>\r\n+    </div>\r\n+  )\r\n+}\r\n"
+                }
+            ],
+            "date": 1742277959516,
+            "name": "Commit-0",
+            "content": ""
+        }
+    ]
+}

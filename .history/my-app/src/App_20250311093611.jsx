@@ -1,0 +1,25 @@
+import React, { useState } from 'react'
+
+
+
+export default function App() {
+    const [newer,setnewer]=useState({
+        name:'jonibek',
+        age:'20',
+        country:'Uzb'
+    })
+    const draw=()=>{
+      newer.name='jamshid'
+      newer.age='21'
+      newer.country='uzb'
+      setnewer({...newer})
+    }
+  return (
+    <div className='men'>
+        <h3><p>ismi:</p>{newer.name}</h3>
+        <h3><p>yoshi:</p>{newer.age}</h3>
+        <h3><p>davlat:</p>{newer.country}</h3>
+        <button onClick={}>edit</button>
+    </div>
+  )
+}

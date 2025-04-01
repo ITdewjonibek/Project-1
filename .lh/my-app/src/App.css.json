@@ -1,0 +1,162 @@
+{
+    "sourceFile": "my-app/src/App.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 36,
+            "patches": [
+                {
+                    "date": 1741434623025,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741434641560,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n-div{\r\n-    \r\n+h2{\r\n+    background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741434667509,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n h2{\r\n-    background-color:red;\r\n+    color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741434927789,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n h2{\r\n-    color:red;\r\n+    color:rgb(172, 27, 27);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741435190437,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n h2{\r\n-    color:rgb(172, 27, 27);\r\n+    color:rgb(71, 172, 27);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741435199678,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n h2{\r\n-    color:rgb(71, 172, 27);\r\n+    color:rgb(172, 27, 150);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438073387,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +0,0 @@\n-h2{\r\n-    color:rgb(172, 27, 150);\r\n-}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438384720,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,1 @@\n+div{}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438431966,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +0,0 @@\n-div{}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438547547,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,3 @@\n+center{\r\n+    \r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438561018,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n center{\r\n-    \r\n+    w\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438594237,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n center{\r\n-    w\r\n+    width:1440px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438600516,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,4 @@\n center{\r\n     width:1440px;\r\n+    height:100px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438606440,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n center{\r\n     width:1440px;\r\n-    height:100px;\r\n+    height:1000px;\r\n+    background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741438621257,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-center{\r\n+.center{\r\n     width:1440px;\r\n     height:1000px;\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600114394,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,1 @@\n-.center{\r\n-    width:1440px;\r\n-    height:1000px;\r\n-    background-color:red;\r\n-}\n\\ No newline at end of file\n+.dar\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600119479,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-.dar\n\\ No newline at end of file\n+.darkglass{\r\n+    \r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600179581,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,4 @@\n .darkglass{\r\n-    \r\n+  width:100%;\r\n+  height:;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600186036,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n .darkglass{\r\n   width:100%;\r\n-  height:;   \r\n+  height:100%;\r\n+  background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600285795,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n-.darkglass{\r\n+.darkglass\r\n+{\r\n   width:100%;\r\n   height:100%;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600342970,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,5 @@\n-.darkglass\r\n-{\r\n+.darkglass{\r\n   width:100%;\r\n-  height:100%;\r\n+  height:300px;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600351166,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .darkglass{\r\n   width:100%;\r\n-  height:300px;\r\n+  height:auto;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600358050,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .darkglass{\r\n   width:100%;\r\n-  height:auto;\r\n+  height:600px;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600368376,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .darkglass{\r\n   width:100%;\r\n-  height:600px;\r\n+  height:700px;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600376537,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .darkglass{\r\n   width:100%;\r\n-  height:700px;\r\n+  height:72\\30px;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600386543,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .darkglass{\r\n   width:100%;\r\n-  height:72\\30px;\r\n+  height:728px;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600392206,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .darkglass{\r\n   width:100%;\r\n-  height:728px;\r\n+  height:729px;\r\n   background-color:black;   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600469911,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n-  background-color:black;   \r\n+  background-color:black;\r\n+  background: linear-gradient(#e66465, #9198e5);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600487964,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#e66465, #9198e5);   \r\n+  background: linear-gradient(#211d1d, #9198e5);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600493428,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#211d1d, #9198e5);   \r\n+  background: linear-gradient(#3f3c3c, #9198e5);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600509345,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#3f3c3c, #9198e5);   \r\n+  background: linear-gradient(#0f0e0e, #9198e5);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600517066,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#0f0e0e, #9198e5);   \r\n+  background: linear-gradient(#0f0e0e, #38383c);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600524078,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#0f0e0e, #38383c);   \r\n+  background: linear-gradient(#0f0e0e, #1b1b1b);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600531549,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#0f0e0e, #1b1b1b);   \r\n+  background: linear-gradient(#0f0e0e, #1b1b1b5d);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600543007,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#0f0e0e, #1b1b1b5d);   \r\n+  background: linear-gradient(#0f0e0e, #3f3f4077);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600550940,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#0f0e0e, #0d0d0f77);   \r\n+  background: linear-gradient(#0f0e0e, #0d0d0fa0);   \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741600600331,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .darkglass{\r\n   width:100%;\r\n   height:729px;\r\n   background-color:black;\r\n-  background: linear-gradient(#0f0e0e, #25272bef);   \r\n+  background: linear-gradient(#0f0e0e, #252a2bef);   \r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1741434623025,
+            "name": "Commit-0",
+            "content": "div{\r\n    \r\n}"
+        }
+    ]
+}

@@ -1,0 +1,130 @@
+{
+    "sourceFile": "my-app/src/App.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 28,
+            "patches": [
+                {
+                    "date": 1741369026220,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741369031996,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,7 +4,7 @@\n export function Main(){\n     return <div>\n         <h1>Main</h1>\n         <img className={\"imga==age\"} src={bgImg} alt=\"#\"/>\n-        <Ahmoq/>\n+        \n     </div>\n }\n"
+                },
+                {
+                    "date": 1741369039202,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,8 +3,8 @@\n \n export function Main(){\n     return <div>\n         <h1>Main</h1>\n-        <img className={\"imga==age\"} src={bgImg} alt=\"#\"/>\n         \n+        \n     </div>\n }\n"
+                },
+                {
+                    "date": 1741369047978,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n+\n import \"./main.css\"\n-import bgImg from \"./images/Rectangle 1.png\"\n \n export function Main(){\n     return <div>\n         <h1>Main</h1>\n"
+                },
+                {
+                    "date": 1741369058141,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +0,0 @@\n-\n-import \"./main.css\"\n-\n-export function Main(){\n-    return <div>\n-        <h1>Main</h1>\n-        \n-        \n-    </div>\n-}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741369066142,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,7 @@\n+import React from 'react'\n \n+export default function App() {\n+  return (\n+    <div>App</div>\n+  )\n+}\n"
+                },
+                {
+                    "date": 1741369181763,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n-export default function App() {\n+export default function app() {\n   return (\n     <div>App</div>\n   )\n }\n"
+                },
+                {
+                    "date": 1741369191996,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n-export default function app() {\n+export default function App() {\n   return (\n     <div>App</div>\n   )\n }\n"
+                },
+                {
+                    "date": 1741434322629,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n export default function App() {\n   return (\n-    <div>App</div>\n+    \n   )\n }\n"
+                },
+                {
+                    "date": 1741434413994,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n import React from 'react'\n+import\n \n export default function App() {\n   return (\n     \n"
+                },
+                {
+                    "date": 1741434421993,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import\n+import app from \n \n export default function App() {\n   return (\n     \n"
+                },
+                {
+                    "date": 1741434430912,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import app from \n+import app from './App.css'\n \n export default function App() {\n   return (\n     \n"
+                },
+                {
+                    "date": 1741434436715,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import app from './App.css'\n+import App from './App.css'\n \n export default function App() {\n   return (\n     \n"
+                },
+                {
+                    "date": 1741434447476,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,5 @@\n import React from 'react'\n-import App from './App.css'\n \n export default function App() {\n   return (\n     \n"
+                },
+                {
+                    "date": 1741434453676,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n export default function App() {\n   return (\n-    \n+    <div\n   )\n }\n"
+                },
+                {
+                    "date": 1741434601866,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n-\n+import ''\n export default function App() {\n   return (\n-    <div\n+    <div></div>\n   )\n }\n"
+                },
+                {
+                    "date": 1741434608453,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import ''\n+import 'App'\n export default function App() {\n   return (\n     <div></div>\n   )\n"
+                },
+                {
+                    "date": 1741434614171,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import 'App'\n+import './App.css'\n export default function App() {\n   return (\n     <div></div>\n   )\n"
+                },
+                {
+                    "date": 1741434646738,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n import './App.css'\n export default function App() {\n   return (\n-    <div></div>\n+    <div</div>\n   )\n }\n"
+                },
+                {
+                    "date": 1741434653769,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n import './App.css'\n export default function App() {\n   return (\n-    <div</div>\n+    <h2></h2>\n   )\n }\n"
+                },
+                {
+                    "date": 1741434907570,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n import './App.css'\n export default function App() {\n   return (\n-    <h2></h2>\n+    <h2>sa</h2>\n   )\n }\n"
+                },
+                {
+                    "date": 1741435037584,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import './App.css'\n+import './index.css'\n export default function App() {\n   return (\n     <h2>sa</h2>\n   )\n"
+                },
+                {
+                    "date": 1741435058954,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import './index.css'\n+import './.css'\n export default function App() {\n   return (\n     <h2>sa</h2>\n   )\n"
+                },
+                {
+                    "date": 1741435072572,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import './.css'\n+import './a.css'\n export default function App() {\n   return (\n     <h2>sa</h2>\n   )\n"
+                },
+                {
+                    "date": 1741435281227,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-import './a.css'\n+// import './App.css'\n export default function App() {\n   return (\n     <h2>sa</h2>\n   )\n"
+                },
+                {
+                    "date": 1741435291596,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n-// import './App.css'\n+\n export default function App() {\n   return (\n     <h2>sa</h2>\n   )\n"
+                },
+                {
+                    "date": 1741438082259,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n export default function App() {\n   return (\n-    <h2>sa</h2>\n+    \n   )\n }\n"
+                },
+                {
+                    "date": 1741438523426,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n export default function App() {\n   return (\n-    ,\n+    \n   )\n }\n"
+                },
+                {
+                    "date": 1741439597053,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import React from 'react'\n \n export default function App() {\n   return (\n-    <div></div>\n+    <div>s</div>\n     <div className='center'>\n       \n     </div>\n   )\n"
+                }
+            ],
+            "date": 1741369026220,
+            "name": "Commit-0",
+            "content": "import \"./main.css\"\nimport bgImg from \"./images/Rectangle 1.png\"\n\nexport function Main(){\n    return <div>\n        <h1>Main</h1>\n        <img className={\"imga==age\"} src={bgImg} alt=\"#\"/>\n        <Ahmoq/>\n    </div>\n}\n"
+        }
+    ]
+}

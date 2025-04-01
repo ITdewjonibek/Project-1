@@ -1,0 +1,190 @@
+{
+    "sourceFile": "my-app/src/main.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 43,
+            "patches": [
+                {
+                    "date": 1741458793774,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741458857596,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,7 @@\n-r\n\\ No newline at end of file\n+import React from 'react'\r\n+\r\n+export default function main() {\r\n+  return (\r\n+    <div className=''></div>\r\n+  )\r\n+}\r\n"
+                },
+                {
+                    "date": 1741459088775,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,9 @@\n import React from 'react'\r\n \r\n export default function main() {\r\n   return (\r\n-    <div className=''></div>\r\n+    <div className='main'>\r\n+        im\r\n+    </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459094829,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        im\r\n+        <img\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459100651,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img\r\n+        <img src=''></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459110309,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src=''></img>\r\n+        <img src='.img'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459121632,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='.img'></img>\r\n+        <img src='.img/i'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459129349,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='.img/i'></img>\r\n+        <img src='.img/image.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459141832,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='.img/image.png'></img>\r\n+        <img src='.img/.image.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459157890,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='.img/.image.png'></img>\r\n+        <img src='./image.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459207774,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='./image.png'></img>\r\n+        <img src='D:\\figmaproject\\react Jonibek\\my-app\\src\\img\\image.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459231352,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='D:\\figmaproject\\react Jonibek\\my-app\\src\\img\\image.png'></img>\r\n+        <img src='img\\image.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459239638,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='img\\image.png'></img>\r\n+        <img src='./img\\image.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459295584,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='./img\\image.png'></img>\r\n+        <img src='/myImage.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459301528,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='/myImage.png'></img>\r\n+        <img src='/image.png'></img>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459319629,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,8 @@\n \r\n export default function main() {\r\n   return (\r\n     <div className='main'>\r\n-        <img src='/image.png'></img>\r\n+        \r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741459441780,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,10 @@\n-import React from 'react'\r\n+import React from 'react';\r\n+import image from '../img/image.png'; // Rasmni import qilish\r\n \r\n-export default function main() {\r\n+export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n-        \r\n+      <img src={image} alt=\"Description\" />\r\n     </div>\r\n-  )\r\n+  );\r\n }\r\n"
+                },
+                {
+                    "date": 1741459454601,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '../img/image.png'; // Rasmni import qilish\r\n+import image from '../image.png'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459470984,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '../image.png'; // Rasmni import qilish\r\n+import image from 'image.png'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459484645,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from 'image.png'; // Rasmni import qilish\r\n+import image from './image.png'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459493176,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from './image.png'; // Rasmni import qilish\r\n+import image from 'im'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459500452,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from 'im'; // Rasmni import qilish\r\n+import image from 'img'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459561574,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from 'img'; // Rasmni import qilish\r\n+import image from ''; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459567904,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from ''; // Rasmni import qilish\r\n+import image from '..img'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459575004,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '..img'; // Rasmni import qilish\r\n+import image from '..img/image.png'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459616218,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n import React from 'react';\r\n-import image from '..img/image.png'; // Rasmni import qilish\r\n+import image from '..console.log();\r\n+'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459621414,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n import React from 'react';\r\n-import image from '..console.log();\r\n-'; // Rasmni import qilish\r\n+import image from '..logo'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459628528,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '..logo'; // Rasmni import qilish\r\n+import image from '..logo192.png'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459639879,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '..logo192.png'; // Rasmni import qilish\r\n+import image from '../logo192.png'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459646405,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '../logo192.png'; // Rasmni import qilish\r\n+import image from '../public/'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459653139,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '../public/'; // Rasmni import qilish\r\n+import image from '../public/lo'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459660521,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '../public/lo'; // Rasmni import qilish\r\n+import image from '../public/logo192.pn'; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459691798,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '../public/logo192.pn'; // Rasmni import qilish\r\n+import image from ''; // Rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459775843,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from ''; // Rasmni import qilish\r\n+import image from '../img/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459823885,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import image from '../img/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+import Image from '../img/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459876321,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,10 @@\n+import React from 'react';\r\n+import Image from '.image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+\r\n+export default function Main() {\r\n+  return (\r\n+    <div className='main'>\r\n+      <img src={Image} alt=\"Description\" />\r\n+    </div>\r\n+  );\r\n+}\r\n"
+                },
+                {
+                    "date": 1741459889149,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,20 +1,10 @@\n import React from 'react';\r\n-import Image from '.image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+import Image from './image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n       <img src={Image} alt=\"Description\" />\r\n     </div>\r\n   );\r\n }\r\n-import React from 'react';\r\n-import Image from '../img/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n-\r\n-export default function Main() {\r\n-  return (\r\n-    <div className='main'>\r\n-      <img src={image} alt=\"Description\" />\r\n-    </div>\r\n-  );\r\n-}\r\n"
+                },
+                {
+                    "date": 1741459950346,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import Image from './image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+import Image from '.img/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459960970,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react';\r\n-import Image from '.img/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+import Image from '..imgf/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n"
+                },
+                {
+                    "date": 1741459967930,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,10 @@\n+import React from 'react';\r\n+import Image from '.imgf/.image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+\r\n+export default function Main() {\r\n+  return (\r\n+    <div className='main'>\r\n+      <img src={Image} alt=\"Description\" />\r\n+    </div>\r\n+  );\r\n+}\r\n"
+                },
+                {
+                    "date": 1741459975459,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,20 +1,10 @@\n import React from 'react';\r\n-import Image from '.imgf/.image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+import Image from '.imgf/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n       <img src={Image} alt=\"Description\" />\r\n     </div>\r\n   );\r\n }\r\n-import React from 'react';\r\n-import Image from '..imgf/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n-\r\n-export default function Main() {\r\n-  return (\r\n-    <div className='main'>\r\n-      <img src={Image} alt=\"Description\" />\r\n-    </div>\r\n-  );\r\n-}\r\n"
+                },
+                {
+                    "date": 1741460694160,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,11 @@\n import React from 'react';\r\n-import Image from '.imgf/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n+import Image from './imgf/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n \r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n       <img src={Image} alt=\"Description\" />\r\n+      img\r\n     </div>\r\n   );\r\n }\r\n"
+                },
+                {
+                    "date": 1741460700430,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,8 +4,8 @@\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n       <img src={Image} alt=\"Description\" />\r\n-      <img ></img>\r\n+      <img s></img>\r\n     </div>\r\n   );\r\n }\r\n"
+                },
+                {
+                    "date": 1741460738650,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react';\r\n import Image from './imgf/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish\r\n-import Imf from './imgf/'\r\n+import Imf from './imgf/i'\r\n export default function Main() {\r\n   return (\r\n     <div className='main'>\r\n       <img src={Image} alt=\"Description\" />\r\n"
+                }
+            ],
+            "date": 1741458793774,
+            "name": "Commit-0",
+            "content": "r"
+        }
+    ]
+}

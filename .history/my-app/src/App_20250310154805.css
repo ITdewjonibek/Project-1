@@ -1,0 +1,66 @@
+/* .darkglass{
+  width:100%;
+  height:729px;
+  padding-top:150px;
+  background-color:black;
+  background: linear-gradient(217deg, rgb(29, 29, 29), rgba(63, 62, 62, 0.881) 70.71%),
+            linear-gradient(127deg, rgba(84, 86, 84, 0.8), rgba(0,255,0,0) 70.71%),
+            linear-gradient(336deg, rgba(18, 18, 18, 0.921), rgba(130, 130, 131, 0.924) 70.71%);  
+}
+.darkglass .dark{
+    width:800px;
+    transform: scaleY(0.3);
+    height: 300px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+    margin:0px auto;
+    background-color: antiquewhite;
+    border-radius:50%;
+} */
+.darkglass {
+    width: 100%;
+    height: 729px;
+    padding-top: 150px;
+    background-color: black;
+    background: linear-gradient(217deg, rgb(29, 29, 29), rgba(63, 62, 62, 0.881) 70.71%),
+                linear-gradient(127deg, rgba(84, 86, 84, 0.8), rgba(0,255,0,0) 70.71%),
+                linear-gradient(336deg, rgba(18, 18, 18, 0.921), rgba(130, 130, 131, 0.924) 70.71%);  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .darkglass .dark {
+      width: 800px;
+      height: 300px;
+      transform: scaleY(0.3);
+      background-color: antiquewhite;
+      border-radius: 50%;
+      position: relative;
+      box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* 3D qirra qo‘shish */
+  .darkglass .dark::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 30px;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), transparent);
+      border-radius: 50%;
+      top: 95%;
+      left: 0;
+      transform: rotateX(90deg);
+  }
+  
+  /* Yaltiroq effekt */
+  .darkglass .dark::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(255, 255, 255, 0.2), transparent);
+      border-radius: 50%;
+      top: 0;
+      left: 0;
+  }
+  

@@ -1,0 +1,11 @@
+import React from 'react';
+import Image from './imgf/image.png'; // Bir qadam orqaga chiqib, img papkasidan rasmni import qilish
+import Imf from
+export default function Main() {
+  return (
+    <div className='main'>
+      <img src={Image} alt="Description" />
+      <img src={Imf}></img>
+    </div>
+  );
+}

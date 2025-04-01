@@ -1,0 +1,40 @@
+.center{
+    width:1170px;
+    height:1000px;
+    background-color:gray;
+}
+.center .gift{
+    width:100%;
+    height:260px;
+    background-color:red;
+}
+.center .gift{
+    display: flex;
+    gap:30px;
+    align-items: center;
+
+}
+.center .gift .igol{
+    display: flex;
+    gap:14px;
+
+    align-items: center;
+    width:270px;
+    height: 60px;
+    border:1.5px solid #CCCCCC;
+}
+.center .gift .igol .sircle{
+    border-radius:50%;
+   
+    width:45px;
+    border:1px solid chartreuse;
+    height:45px;
+}
+.center .gift .igol .sircle svg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+

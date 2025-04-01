@@ -1,0 +1,206 @@
+{
+    "sourceFile": "vite-project/src/App.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 47,
+            "patches": [
+                {
+                    "date": 1742186339258,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742278176379,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,4 @@\n+.wrap{\r\n+    width:100%;\r\n+    h\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278181692,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,4 @@\n .wrap{\r\n     width:100%;\r\n-    h\r\n+    height:;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278187103,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,4 @@\n .wrap{\r\n     width:100%;\r\n-    height:;\r\n+    height:1vh;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278291541,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n .wrap{\r\n     width:100%;\r\n-    height:1vh;\r\n+    height:100vh;\r\n+    background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278298257,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n     background-color:red;\r\n-}\n\\ No newline at end of file\n+}\r\n"
+                },
+                {
+                    "date": 1742278307351,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,7 @@\n+*{\r\n+  \r\n+}\r\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n     background-color:red;\r\n"
+                },
+                {
+                    "date": 1742278312804,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,8 @@\n *{\r\n-  \r\n+  margin: 0;\r\n+  padding: 0;\r\n+  b\r\n }\r\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n"
+                },
+                {
+                    "date": 1742278318508,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n *{\r\n   margin: 0;\r\n   padding: 0;\r\n-  b\r\n+  box-sizing: border-box;\r\n }\r\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n"
+                },
+                {
+                    "date": 1742278327977,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,9 @@\n *{\r\n   margin: 0;\r\n   padding: 0;\r\n   box-sizing: border-box;\r\n+  font\r\n }\r\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n"
+                },
+                {
+                    "date": 1742278344868,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,12 @@\n *{\r\n   margin: 0;\r\n   padding: 0;\r\n   box-sizing: border-box;\r\n-  font\r\n+  font-family:cursive;\r\n }\r\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n     background-color:red;\r\n }\r\n+\r\n"
+                },
+                {
+                    "date": 1742278350498,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,6 +7,7 @@\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n     background-color:red;\r\n+    display:flex;\r\n }\r\n \r\n"
+                },
+                {
+                    "date": 1742278357541,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,5 +9,6 @@\n     height:100vh;\r\n     background-color:red;\r\n     display:flex;\r\n }\r\n+.wrap\r\n \r\n"
+                },
+                {
+                    "date": 1742278365439,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,6 +9,6 @@\n     height:100vh;\r\n     background-color:red;\r\n     display:flex;\r\n }\r\n-.wrap\r\n+.wrap{}\r\n \r\n"
+                },
+                {
+                    "date": 1742278371125,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,6 +9,6 @@\n     height:100vh;\r\n     background-color:red;\r\n     display:flex;\r\n }\r\n-.wrap{}\r\n+.wrap {}\r\n \r\n"
+                },
+                {
+                    "date": 1742278431465,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,6 +9,8 @@\n     height:100vh;\r\n     background-color:red;\r\n     display:flex;\r\n }\r\n-.wrap {}\r\n+.wrap .chats{\r\n+    width:;\r\n+}\r\n \r\n"
+                },
+                {
+                    "date": 1742278440254,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,7 +10,9 @@\n     background-color:red;\r\n     display:flex;\r\n }\r\n .wrap .chats{\r\n-    width:;\r\n+    width:70%;\r\n+    height:auto;\r\n+    background-color:blue;\r\n }\r\n \r\n"
+                },
+                {
+                    "date": 1742278451841,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,5 +14,5 @@\n     width:70%;\r\n     height:auto;\r\n     background-color:blue;\r\n }\r\n-\r\n+.wrap .\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278502610,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,5 +14,5 @@\n     width:70%;\r\n     height:auto;\r\n     background-color:blue;\r\n }\r\n-.wrap .\n\\ No newline at end of file\n+.wrap .User\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278518907,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,5 +14,8 @@\n     width:70%;\r\n     height:auto;\r\n     background-color:blue;\r\n }\r\n-.wrap .User\n\\ No newline at end of file\n+.wrap .User{\r\n+    width:30%;\r\n+    background-color:;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278560032,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,6 +16,6 @@\n     background-color:blue;\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n-    background-color:;\r\n+    background-color:rgb(93, 89, 89);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278565090,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background-color:blue;\r\n+    background-color:rgb(128, 128, 138);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n     background-color:rgb(93, 89, 89);\r\n"
+                },
+                {
+                    "date": 1742278627805,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,14 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background-color:rgb(128, 128, 138);\r\n+    background-color:rgb(189, 189, 192);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n+    background: rgba(0, 0, 0, 0.3); /* Qora rang, lekin 30% shaffof */\r\n+    backdrop-filter: blur(15px);\r\n+    border-radius: 12px;\r\n+    border: 1px solid rgba(255, 255, 255, 0.2);\r\n     background-color:rgb(93, 89, 89);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278642235,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,10 +16,7 @@\n     background-color:rgb(189, 189, 192);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n-    background: rgba(0, 0, 0, 0.3); /* Qora rang, lekin 30% shaffof */\r\n-    backdrop-filter: blur(15px);\r\n-    border-radius: 12px;\r\n-    border: 1px solid rgba(255, 255, 255, 0.2);\r\n+    \r\n     background-color:rgb(93, 89, 89);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278707444,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,7 +16,6 @@\n     background-color:rgb(189, 189, 192);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n-    \r\n     background-color:rgb(93, 89, 89);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278820734,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,6 +16,7 @@\n     background-color:rgb(189, 189, 192);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n+    \r\n     background-color:rgb(93, 89, 89);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278831422,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,11 +12,15 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background-color:rgb(189, 189, 192);\r\n+    background: rgba(255, 255, 255, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n+    border: 1px solid rgba(255, 255, 255, 0.4);\r\n+    border-radius: 15px;\r\n+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n+    /* background-color:rgb(189, 189, 192); */\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n-    \r\n     background-color:rgb(93, 89, 89);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742278844163,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -17,9 +17,8 @@\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     border: 1px solid rgba(255, 255, 255, 0.4);\r\n     border-radius: 15px;\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n-    /* background-color:rgb(189, 189, 192); */\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n     background-color:rgb(93, 89, 89);\r\n"
+                },
+                {
+                    "date": 1742278850932,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,11 +12,10 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(255, 255, 255, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(222, 215, 215, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n-    border: 1px solid rgba(255, 255, 255, 0.4);\r\n     border-radius: 15px;\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742278863621,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,11 +12,10 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(222, 215, 215, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(100, 204, 168, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n-    border-radius: 15px;\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n"
+                },
+                {
+                    "date": 1742279449778,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(100, 204, 168, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(178, 195, 189, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742279459000,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(178, 195, 189, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(11, 185, 124, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742279469906,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n }\r\n .wrap{\r\n     width:100%;\r\n     height:100vh;\r\n-    background-color:red;\r\n+    background-color:rgb(0, 0, 0);\r\n     display:flex;\r\n }\r\n .wrap .chats{\r\n     width:70%;\r\n"
+                },
+                {
+                    "date": 1742279476091,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(11, 185, 124, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(74, 85, 81, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742279493178,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,12 +12,12 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(74, 85, 81, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(180, 194, 189, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n-    background-color:rgb(93, 89, 89);\r\n+    background-color:rgb(45, 41, 41);\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742279519681,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(180, 194, 189, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(115, 168, 149, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742279528076,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(115, 168, 149, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(115, 127, 168, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742279535087,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(115, 127, 168, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(153, 168, 115, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742279556601,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(153, 168, 115, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(87, 83, 73, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n"
+                },
+                {
+                    "date": 1742398940997,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,12 +12,17 @@\n }\r\n .wrap .chats{\r\n     width:70%;\r\n     height:auto;\r\n-    background: rgba(87, 83, 73, 0.7); /* Oq rang, 70% shaffoflik */\r\n+    background: rgba(128, 123, 114, 0.7); /* Oq rang, 70% shaffoflik */\r\n     backdrop-filter: blur(25px); /* Kuchli blur effekti */\r\n     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\r\n }\r\n .wrap .User{\r\n     width:30%;\r\n     background-color:rgb(45, 41, 41);\r\n+}\r\n+.uset{\r\n+    width:100%;\r\n+    height:30px;\r\n+    background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742403216308,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,6 +23,7 @@\n }\r\n .uset{\r\n     width:100%;\r\n     height:30px;\r\n+    ma\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742403225234,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,8 +22,8 @@\n     background-color:rgb(45, 41, 41);\r\n }\r\n .uset{\r\n     width:100%;\r\n-    height:30px;\r\n-    ma\r\n+    height:50px;\r\n+    margin-top:30px;\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742403230791,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,7 +23,8 @@\n }\r\n .uset{\r\n     width:100%;\r\n     height:50px;\r\n+    di\r\n     margin-top:30px;\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742403238838,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,8 +23,9 @@\n }\r\n .uset{\r\n     width:100%;\r\n     height:50px;\r\n-    di\r\n+    display:flex;\r\n+    align-items: center;\r\n     margin-top:30px;\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742403244400,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -25,7 +25,8 @@\n     width:100%;\r\n     height:50px;\r\n     display:flex;\r\n     align-items: center;\r\n+    text-align: ;\r\n     margin-top:30px;\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742403252308,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -25,8 +25,8 @@\n     width:100%;\r\n     height:50px;\r\n     display:flex;\r\n     align-items: center;\r\n-    text-align: ;\r\n+    pa\r\n     margin-top:30px;\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742403262979,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -25,8 +25,8 @@\n     width:100%;\r\n     height:50px;\r\n     display:flex;\r\n     align-items: center;\r\n-    padding-left:50px;\r\n+    padding-left:70px;\r\n     margin-top:30px;\r\n     background-color:red;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742410144469,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -34,6 +34,6 @@\n }\r\n .btn{\r\n     width:100%;\r\n     height: 40px;\r\n-    background-color:rgb(128, 91, 91);\r\n+    background-color:rgb(133, 46, 46);\r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1742186339258,
+            "name": "Commit-0",
+            "content": ""
+        }
+    ]
+}

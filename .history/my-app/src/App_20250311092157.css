@@ -1,0 +1,13 @@
+.men{
+    width:400px;
+    padding:20px 20px;
+    margin:100px auto;
+    height: 400px;
+    color:white;
+    background-color:rgb(52, 43, 43);
+}
+.men h3{
+    width:90%;
+    height: 30px;
+    background-color: black;
+}

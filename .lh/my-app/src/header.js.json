@@ -1,0 +1,38 @@
+{
+    "sourceFile": "my-app/src/header.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 5,
+            "patches": [
+                {
+                    "date": 1741438146746,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741438218017,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n export default function header() {\n   return (\n-    \n+    dispatchEvent\n   )\n }\n"
+                },
+                {
+                    "date": 1741438225091,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n export default function header() {\n   return (\n-    dispatchEvent\n+    <div></div>\n   )\n }\n"
+                },
+                {
+                    "date": 1741438237748,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n-export default function header() {\n+export default function Header() {\n   return (\n-    <div></div>\n+    <div>salom</div>\n   )\n }\n"
+                },
+                {
+                    "date": 1741438291311,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n-export default function Header() {\n+export default function header() {\n   return (\n     <div>salom</div>\n   )\n }\n"
+                },
+                {
+                    "date": 1741438405744,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import React from 'react'\n \n-export default function header() {\n+export default function () {\n   return (\n     <div>salom</div>\n   )\n }\n"
+                }
+            ],
+            "date": 1741438146746,
+            "name": "Commit-0",
+            "content": "import React from 'react'\n\nexport default function header() {\n  return (\n    \n  )\n}\n"
+        }
+    ]
+}

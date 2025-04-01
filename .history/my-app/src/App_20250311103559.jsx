@@ -1,0 +1,41 @@
+import React from 'react'
+
+export default function App() {
+  const [user,setuser]=setuser({
+    
+  })
+  function adduser(){
+    user.push({
+      id:user.length+1,
+      name:'Jonibek',
+      age:
+      
+    })
+  }
+  return (
+    <>
+    <button onClick={adduser}>add</button>
+    <table class="table ">
+  <thead>
+    <tr>
+      <th scope="col" >#</th>
+      <th scope="col">First</th>
+      <th scope="col">Last</th>
+      <th scope="col">age</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      {/* <th class="table-primary" scope="row">1</th>
+      <td class="table-primary">Jonibek</td>
+      <td class="table-primary">Jo'rayev</td>
+      <td class="table-primary">20</td> */}
+      
+    </tr>
+    
+  </tbody>
+</table>
+    </>
+    
+  )
+}

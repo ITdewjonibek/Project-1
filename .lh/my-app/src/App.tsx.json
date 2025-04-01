@@ -1,0 +1,126 @@
+{
+    "sourceFile": "my-app/src/App.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 27,
+            "patches": [
+                {
+                    "date": 1741666183781,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741666200059,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import React, from 'react'\r\n+import React from 'react'\r\n \r\n \r\n \r\n export default function App() {\r\n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        \r\n+       \r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666334512,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-       \r\n+       <h1></h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666382956,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-       <h1></h1>\r\n+       <h1>{}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666397200,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-       <h1>{}</h1>\r\n+       <h1>{set}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666402570,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-       <h1>{set}</h1>\r\n+       <h1>{}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666410036,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-       <h1>{}</h1>\r\n+       <h1>{setnewer}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666458808,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import React from 'react'\r\n+import React, { useState } from 'react'\r\n \r\n \r\n \r\n export default function App() {\r\n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-       <h1>{setnewer}</h1>\r\n+        \r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666499493,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        \r\n+        <h1></h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666506408,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1></h1>\r\n+        <h1>skao</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666516023,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>skao</h1>\r\n+        <h1>set</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666524945,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>set</h1>\r\n+        <h1>{setnewer</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666546884,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{setnewer</h1>\r\n+        <h1>{newer}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666553903,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer}</h1>\r\n+        <h1>{{newer}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666559613,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{{newer}</h1>\r\n+        <h1>{'newer}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666606490,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,15 +2,15 @@\n \r\n \r\n \r\n export default function App() {\r\n-    const [nemwer,setnewer]=useState({\r\n+    const [newer,setnewer]=useState({\r\n         name:'jonibek',\r\n         age:'20',\r\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{'newer}</h1>\r\n+        <h1>{newer}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666617309,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer}</h1>\r\n+        <h1>{newer.}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666627057,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.}</h1>\r\n+        <h1>{newer.name}{}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666632333,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.name}{}</h1>\r\n+        <h1>{newer.name}{newer.age}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666638569,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.name}{newer.age}</h1>\r\n+        <h1>{newer.name}{newer.age}{newer.co}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666653044,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.name}{newer.age}{newer.co}</h1>\r\n+        <h1>{newer.name}{newer.age}+{newer.country}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666661117,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.name}{newer.age}+{newer.country}</h1>\r\n+        <h1>{newer.name}{newer.age}{newer.country}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666673373,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,7 +10,8 @@\n     })\r\n   return (\r\n     <div>\r\n         <h1>{newer.name}{newer.age}{newer.country}</h1>\r\n+        <h1></h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666679661,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.name}{newer.age}{newer.country}</h1>\r\n-        <h1></h1>\r\n+        <h1>{newer.name}{newer.country}</h1>\r\n+        <h1>{newer.age}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666687814,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,10 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.name}{newer.country}</h1>\r\n+        <h1>{newer.name}</h1>\r\n         <h1>{newer.age}</h1>\r\n+        <h1>{newer.country}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666696669,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n         country:'Uzb'\r\n     })\r\n   return (\r\n     <div>\r\n-        <h1>{newer.name}</h1>\r\n+        <h3>{newer.name}</h1>\r\n         <h1>{newer.age}</h1>\r\n         <h1>{newer.country}</h1>\r\n     </div>\r\n   )\r\n"
+                },
+                {
+                    "date": 1741666702533,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n     })\r\n   return (\r\n     <div>\r\n         <h3>{newer.name}</h3>\r\n-        <h3>{newer.age}</h1>\r\n+        <h3>{newer.age}</h>\r\n         <h3>{newer.country}</h1>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1741666730689,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n         age:'20',\r\n         country:'Uzb'\r\n     })\r\n   return (\r\n-    <div cl>\r\n+    <div cla>\r\n         <h3>{newer.name}</h3>\r\n         <h3>{newer.age}</h3>\r\n         <h3>{newer.country}</h3>\r\n     </div>\r\n"
+                }
+            ],
+            "date": 1741666183780,
+            "name": "Commit-0",
+            "content": "import React, from 'react'\r\n\r\n\r\n\r\nexport default function App() {\r\n    const [nemwer,setnewer]=useState({\r\n        name:'jonibek',\r\n        age:'20',\r\n        country:'Uzb'\r\n    })\r\n  return (\r\n    <div>\r\n        \r\n    </div>\r\n  )\r\n}\r\n"
+        }
+    ]
+}

@@ -1,0 +1,90 @@
+{
+    "sourceFile": "vite-project/src/main.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 18,
+            "patches": [
+                {
+                    "date": 1742186429337,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742186455929,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n-import App from './App.tsx'\n+import App\n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n"
+                },
+                {
+                    "date": 1742186462137,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n-import App\n+import App from\n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n"
+                },
+                {
+                    "date": 1742186470267,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n-import App from\n \n+\n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n   </StrictMode>,\n"
+                },
+                {
+                    "date": 1742186483507,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n+import App from './App.tsx'\n \n-\n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n   </StrictMode>,\n"
+                },
+                {
+                    "date": 1742187895455,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n+imp\n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n"
+                },
+                {
+                    "date": 1742187903244,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-imp\n \n+\n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n   </StrictMode>,\n"
+                },
+                {
+                    "date": 1742278234062,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n+import css\n \n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n"
+                },
+                {
+                    "date": 1742278243624,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-import css\n+import App from './App.tsx'\n \n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n"
+                },
+                {
+                    "date": 1742278249558,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-import App from './App.tsx'\n+import App from './App.css'\n \n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n"
+                },
+                {
+                    "date": 1742278258164,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-import App from './App.css'\n+import A from './App.css'\n \n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n"
+                },
+                {
+                    "date": 1742278265728,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,12 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-import A from './App.css'\n+import Apps from './App.css'\n \n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n+    <App\n   </StrictMode>,\n )\n"
+                },
+                {
+                    "date": 1742278274835,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,7 +6,7 @@\n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n-    <App\n+    <App/>\n   </StrictMode>,\n )\n"
+                },
+                {
+                    "date": 1742278283016,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,12 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-import Apps from './App.css'\n+import './App.css'\n \n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n     <App />\n-    <App/>\n+  \n   </StrictMode>,\n )\n"
+                },
+                {
+                    "date": 1742623525717,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n+bo\n import './App.css'\n \n \n createRoot(document.getElementById('root')!).render(\n"
+                },
+                {
+                    "date": 1742623534013,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,10 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-bo\n+useBootstrapPrefix\n import './App.css'\n+import { useBootstrapPrefix } from 'react-bootstrap/esm/ThemeProvider'\n \n \n createRoot(document.getElementById('root')!).render(\n   <StrictMode>\n"
+                },
+                {
+                    "date": 1742623542352,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-useBootstrapPrefix\n+import bo\n import './App.css'\n import { useBootstrapPrefix } from 'react-bootstrap/esm/ThemeProvider'\n \n \n"
+                },
+                {
+                    "date": 1742623550712,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-import bo\n+import botstra\n import './App.css'\n import { useBootstrapPrefix } from 'react-bootstrap/esm/ThemeProvider'\n \n \n"
+                },
+                {
+                    "date": 1742623559005,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { StrictMode } from 'react'\n import { createRoot } from 'react-dom/client'\n import App from './App.tsx'\n-import botstra\n+useBootstrapPrefix\n import './App.css'\n import { useBootstrapPrefix } from 'react-bootstrap/esm/ThemeProvider'\n \n \n"
+                }
+            ],
+            "date": 1742186429337,
+            "name": "Commit-0",
+            "content": "import { StrictMode } from 'react'\nimport { createRoot } from 'react-dom/client'\nimport App from './App.tsx'\n\ncreateRoot(document.getElementById('root')!).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n)\n"
+        }
+    ]
+}

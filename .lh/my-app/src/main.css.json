@@ -1,0 +1,98 @@
+{
+    "sourceFile": "my-app/src/main.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 20,
+            "patches": [
+                {
+                    "date": 1741458871242,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741458882301,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,5 @@\n .main{\r\n-    width:100;\r\n+    width:100%;\r\n+    height:650px;\r\n+    background-color:;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741458895153,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .main{\r\n     width:100%;\r\n     height:650px;\r\n-    background-color:;\r\n+    background-color:#023047;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741459177606,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n .main{\r\n     width:100%;\r\n     height:650px;\r\n     background-color:#023047;\r\n-}\n\\ No newline at end of file\n+}\r\n+im\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741459185254,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,5 +2,8 @@\n     width:100%;\r\n     height:650px;\r\n     background-color:#023047;\r\n }\r\n-im\n\\ No newline at end of file\n+img{\r\n+    width:300px;\r\n+    height: 300px;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460333000,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,7 +3,7 @@\n     height:650px;\r\n     background-color:#023047;\r\n }\r\n img{\r\n-    width:300px;\r\n+    width:px;\r\n     height: 300px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460338459,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,7 +3,7 @@\n     height:650px;\r\n     background-color:#023047;\r\n }\r\n img{\r\n-    width:px;\r\n-    height: 300px;\r\n+    width:705px;\r\n+    height:px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460352673,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,6 +4,7 @@\n     background-color:#023047;\r\n }\r\n img{\r\n     width:705px;\r\n-    height:px;\r\n+    height:650px;\r\n+    ma\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460360020,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    ma\r\n+    margin-righ:;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460372377,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-righ:;\r\n+    margin-right:10px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460380137,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-right:10px;\r\n+    margin-left:10px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460401725,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:10px;\r\n+    margin-left:px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460421471,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:px;\r\n+    margin-left:755px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460442374,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:755px;\r\n+    margin-left:75px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460473777,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:75px;\r\n+    margin-left:795px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460481331,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:795px;\r\n+    margin-left:800px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460492931,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:800px;\r\n+    margin-left:810px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460501781,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n }\r\n img{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:810px;\r\n+    margin-left:81px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460777152,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n     width:100%;\r\n     height:650px;\r\n     background-color:#023047;\r\n }\r\n-img{\r\n+img1{\r\n     width:705px;\r\n     height:650px;\r\n-    margin-left:81px;\r\n+    margin-left:815px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460805968,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,5 +7,5 @@\n     width:705px;\r\n     height:650px;\r\n     margin-left:815px;\r\n }\r\n-.img\n\\ No newline at end of file\n+.img2\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741460953203,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,8 +9,8 @@\n     margin-left:815px;\r\n }\r\n .img2{\r\n     z-index:-1;\r\n-    ma\r\n+    margin-top: ;\r\n     width:716px;\r\n     height:497px;\r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1741458871242,
+            "name": "Commit-0",
+            "content": ".main{\r\n    width:100;\r\n}"
+        }
+    ]
+}

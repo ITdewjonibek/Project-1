@@ -1,0 +1,90 @@
+{
+    "sourceFile": "my-app/src/free.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 18,
+            "patches": [
+                {
+                    "date": 1741539328566,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1741539344630,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n .free{\r\n     width:100%;\r\n-    height:;\r\n+    height:1466px;\r\n+    background-color:;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539350694,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n-    background-color:;\r\n+    background-color:#F3F3F3;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539376859,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n-    background-color:#F3F3F3;\r\n+    background-color:#ae2424;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539409144,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n+    ma\r\n     background-color:#ae2424;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539422293,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n-    ma\r\n+    margin-top:100px;\r\n     background-color:#ae2424;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539428304,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n-    margin-top:100px;\r\n+    margin-top:0px;\r\n     background-color:#ae2424;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539441252,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n-    margin-top:0px;\r\n+    margin-top:px;\r\n     background-color:#ae2424;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539457431,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n-    margin-top:px;\r\n-    background-color:#ae2424;\r\n+    margin-top:650px;\r\n+    background-color;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539471697,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n .free{\r\n     width:100%;\r\n     height:1466px;\r\n     margin-top:650px;\r\n-    background-color;\r\n+    background-color:#F3F3F3;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539680227,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,5 +2,5 @@\n     width:100%;\r\n     height:1466px;\r\n     margin-top:650px;\r\n     background-color:#F3F3F3;\r\n-}\n\\ No newline at end of file\n+}\r\n"
+                },
+                {
+                    "date": 1741539691160,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,4 +3,5 @@\n     height:1466px;\r\n     margin-top:650px;\r\n     background-color:#F3F3F3;\r\n }\r\n+.free .center\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539698054,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,5 +3,7 @@\n     height:1466px;\r\n     margin-top:650px;\r\n     background-color:#F3F3F3;\r\n }\r\n-.free .center\n\\ No newline at end of file\n+.free .center{\r\n+    \r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539708159,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,6 +4,6 @@\n     margin-top:650px;\r\n     background-color:#F3F3F3;\r\n }\r\n .free .center{\r\n-    \r\n+    width:;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539731873,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,6 +4,6 @@\n     margin-top:650px;\r\n     background-color:#F3F3F3;\r\n }\r\n .free .center{\r\n-    width:;\r\n+    width:1170px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539731973,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,5 +5,6 @@\n     background-color:#F3F3F3;\r\n }\r\n .free .center{\r\n     width:1170px;\r\n+    \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539740908,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n     background-color:#F3F3F3;\r\n }\r\n .free .center{\r\n     width:1170px;\r\n-    \r\n+    height:144;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539747748,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,6 +6,6 @@\n }\r\n .free .center{\r\n     width:1170px;\r\n     height:1466px;\r\n-    \r\n+    bac\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1741539811254,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,6 +8,6 @@\n     width:1170px;\r\n     height:1466px;\r\n     background-color:red;\r\n }\r\n-.free .center{\r\n+.free .center {}\r\n \r\n"
+                }
+            ],
+            "date": 1741539328566,
+            "name": "Commit-0",
+            "content": ".free{\r\n    width:100%;\r\n    height:;\r\n}"
+        }
+    ]
+}

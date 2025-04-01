@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+.grids{
+    padding-top:20px;
+    width:90%;
+    height:300px;
+    margin:0px auto;
+    
+    
+}
+.grids .budget{
+    margin:0px auto;
+    width:450px;
+    justify-content: space-between;
+    height: 80px;
+    background-color:rgb(158, 152, 152);
+    display: flex;
+    align-items: center;
+    padding:0px 10px;
+}
+.grids .budget button{
+    width:70px;
+    height: 40px;
+    outline:none;
+    border:none;
+    border-radius:10px;
+    color:white;
+    background-color:blue;
+}
+
+.grids .page1{
+    display:grid;
+    padding-top:10px;
+    grid-template-columns:1fr 1fr 1fr;
+}

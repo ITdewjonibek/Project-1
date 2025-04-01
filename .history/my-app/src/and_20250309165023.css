@@ -1,0 +1,11 @@
+.center{
+    width:1170px;
+    height:1000px;
+    background-color:gray;
+}
+.center .gift{
+    width:100%;
+    height:260px;
+    background-color:red;
+}
+.center .gift {}

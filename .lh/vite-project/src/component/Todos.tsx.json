@@ -1,0 +1,42 @@
+{
+    "sourceFile": "vite-project/src/component/Todos.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 6,
+            "patches": [
+                {
+                    "date": 1742187785837,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1742187793692,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-tf\n\\ No newline at end of file\n+rf\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1742188103379,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,7 @@\n-rf\n\\ No newline at end of file\n+\r\n+\r\n+export default function Todos() {\r\n+  return (\r\n+    <div>Todos</div>\r\n+  )\r\n+}\r\n"
+                },
+                {
+                    "date": 1742188391685,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,9 @@\n \r\n \r\n export default function Todos() {\r\n   return (\r\n-    <div>Todos</div>\r\n+    <div>\r\n+        \r\n+    </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742188402553,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,9 @@\n \r\n export default function Todos() {\r\n   return (\r\n     <div>\r\n-        \r\n+        <input type=\"text\" />\r\n+        <button></button>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742188949037,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,10 @@\n \r\n \r\n-export default function Todos() {\r\n+export default function Todos(prop) {\r\n   return (\r\n     <div>\r\n         <input type=\"text\" />\r\n-        <button></button>\r\n+        <button>add</button>\r\n     </div>\r\n   )\r\n }\r\n"
+                },
+                {
+                    "date": 1742236695600,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n \r\n \r\n-export default function Todos(prop) {\r\n+export default function Todos(props){\r\n   return (\r\n     <div>\r\n         <input type=\"text\" />\r\n         <button>add</button>\r\n"
+                }
+            ],
+            "date": 1742187785837,
+            "name": "Commit-0",
+            "content": "tf"
+        }
+    ]
+}

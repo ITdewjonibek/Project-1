@@ -1,0 +1,8 @@
+import React from 'react'
+import './All.css'
+
+export default function free() {
+  return (
+    <div className='center'>kkk</div>
+  )
+}

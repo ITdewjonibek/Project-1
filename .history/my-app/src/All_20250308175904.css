@@ -1,0 +1,10 @@
+.center{
+    width:1440px;
+    height:1000px;
+    background-color:red;
+}
+*{
+    margin: 0;
+    padding: 0;
+    
+}
